@@ -1,0 +1,34 @@
+QMainWindow{
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,stop:0 #9370db, stop:1 #007DC1);
+}
+
+QWidget{
+    padding:5px;
+    font-size:26px;
+}
+
+QPushButton#btn_choice{
+    border:None;
+    font-size:26px;
+    color:black;
+}
+QPushButton#btn_choice:focus{
+    background-color: rgba(0, 250, 255, 0.7);
+    border-radius:12px;
+}
+
+QPushButton#login_objects{
+    background-color:#E7FD41;
+}
+
+
+
+#login_objects{
+    border-radius:12px;
+}
+
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1,stop:0 #9370db, stop:1 #007DC1);
+
+QCheckBox{
+    font-size:22px;
+}
